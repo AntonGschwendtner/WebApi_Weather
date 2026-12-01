@@ -1,4 +1,4 @@
-namespace Wetterspitze
+namespace WebApi_Weather
 {
     public class WeatherForecast
     {
